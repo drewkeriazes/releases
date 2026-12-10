@@ -32,11 +32,16 @@ def label(name):
     return next((text for end, text in LABELS.items() if name.endswith(end)), name)
 
 
+def order(name):
+    """LABELS order first (Windows, Mac, sums), then the rest by name."""
+    return next((i for i, end in enumerate(LABELS) if name.endswith(end)), len(LABELS)), name
+
+
 def block(release):
     if not release:
         return "No release yet.\n"
     ver = release["tag_name"].rsplit("/", 1)[1]
-    links = " | ".join(f"[{label(a['name'])}]({a['browser_download_url']})" for a in release["assets"])
+    links = " | ".join(f"[{label(a['name'])}]({a['browser_download_url']})" for a in sorted(release["assets"], key=lambda a: order(a["name"])))
     return f"**Latest: {ver}** ({release['published_at'][:10]}): {links} | [Notes]({release['html_url']})\n"
 
 

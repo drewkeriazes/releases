@@ -11,7 +11,7 @@ and buildings. Ride Vail top to bottom, take the chairs back up, race your own g
 ### Browser game (Windows and Apple Silicon Macs)
 
 <!-- latest:snowboardanywhere/web -->
-**Latest: 0.1.2** (2026-12-10): [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-mac.zip) | [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-win.zip) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/web/0.1.2)
+**Latest: 0.1.2** (2026-12-10): [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-win.zip) | [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-mac.zip) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/web/0.1.2)
 <!-- /latest -->
 
 **Windows** (10 or 11, about 1 GB free):
@@ -38,7 +38,7 @@ The native version, still being built. It opens on an empty sky until its resort
 is the one to play for now.
 
 <!-- latest:snowboardanywhere/unity -->
-**Latest: 0.2.0** (2026-12-10): [SHA256 sums](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SHA256SUMS.txt) | [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SnowboardAnywhere-mac.zip) | [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SnowboardAnywhere-win.zip) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/unity/0.2.0)
+**Latest: 0.2.0** (2026-12-10): [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SnowboardAnywhere-win.zip) | [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SnowboardAnywhere-mac.zip) | [SHA256 sums](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.2.0/SHA256SUMS.txt) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/unity/0.2.0)
 <!-- /latest -->
 
 ### Resorts
