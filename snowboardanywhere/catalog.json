@@ -1,0 +1,467 @@
+{
+ "formatVersion": 1,
+ "resorts": [
+  {
+   "slug": "aspen-snowmass",
+   "name": "Aspen Snowmass",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -106.94978954115872,
+    39.18574452290058
+   ],
+   "tier": "silver",
+   "status": "playable",
+   "pack": {
+    "version": 2,
+    "formatVersion": 1,
+    "build": "20261122T160405Z-ac0fa6",
+    "built": "2026-11-22",
+    "pipeline": "4d3807e",
+    "bytes": 125047201,
+    "sha256": "3ad39b634ae1185d5fb587c4b6218ccd5c2ed29af72b380a64befa5530605e3f",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/aspen-snowmass/v2/aspen-snowmass.zip",
+    "content": "c6b503d0687f5abb"
+   }
+  },
+  {
+   "slug": "beaver-creek-resort-arrowhead-mountain",
+   "name": "Beaver Creek Resort (Arrowhead Mountain)",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -106.5304346571643,
+    39.599716756148624
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261125T043538Z-181ecf",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 184715246,
+    "sha256": "d99b0f687671391195fe484109e7c39504e92275be55396253567fc6a5547ebb",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/beaver-creek-resort-arrowhead-mountain/v3/beaver-creek-resort-arrowhead-mountain.zip",
+    "content": "d6888437c977a695"
+   }
+  },
+  {
+   "slug": "bigsky",
+   "name": "Big Sky",
+   "region": "Montana",
+   "country": "US",
+   "lonlat": [
+    -111.41058147668633,
+    45.28371220009888
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 6,
+    "formatVersion": 1,
+    "build": "20261125T171011Z-b5534c",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 257163303,
+    "sha256": "0f79b936cc191040cd716f42018cd55659fa9761edaae43c7793bdc2434b98bd",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/bigsky/v6/bigsky.zip",
+    "content": "66a06b426ff9f9b1"
+   }
+  },
+  {
+   "slug": "boston-mills",
+   "name": "Boston Mills / Brandywine",
+   "region": "Ohio",
+   "country": "US",
+   "lonlat": [
+    -81.55938846025708,
+    41.274222890882655
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 5,
+    "formatVersion": 1,
+    "build": "20261125T043223Z-aae491",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 39152477,
+    "sha256": "ab4aae0c495c00ed84d377e3cc26d30407c199e001e5a7774a5756591655216f",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/boston-mills/v5/boston-mills.zip",
+    "content": "b93a4b8a4dcd3f91"
+   }
+  },
+  {
+   "slug": "breckenridge",
+   "name": "Breckenridge",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -106.08184110822452,
+    39.47501338028009
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 6,
+    "formatVersion": 1,
+    "build": "20261125T044721Z-4c9b5f",
+    "built": "2026-11-25",
+    "pipeline": "0352c25",
+    "bytes": 227209818,
+    "sha256": "fff63d6436d20423845ffb155acd68f91f2933db92b54566e0884a66f2504345",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/breckenridge/v6/breckenridge.zip",
+    "content": "9ed45ff4086b1d90"
+   }
+  },
+  {
+   "slug": "copper-mountain",
+   "name": "Copper Mountain",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -106.16263737236872,
+    39.47468407719426
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 4,
+    "formatVersion": 1,
+    "build": "20261125T165624Z-95c149",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 129739732,
+    "sha256": "86b59e203d73ec90324721b4eff7451227b4e758d88399e543f4f1b285950949",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/copper-mountain/v4/copper-mountain.zip",
+    "content": "0880ffd928077c1a"
+   }
+  },
+  {
+   "slug": "crystal-mountain",
+   "name": "Crystal Mountain",
+   "region": "Washington",
+   "country": "US",
+   "lonlat": [
+    -121.48792056212001,
+    46.93274472998594
+   ],
+   "tier": "silver",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261125T043558Z-bff98c",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 95811756,
+    "sha256": "07ab38ef8a8268e7263ae4a1121226b53d275e99e06c629c7c308d45471f4b3f",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/crystal-mountain/v3/crystal-mountain.zip",
+    "content": "6cdfda307926491b"
+   }
+  },
+  {
+   "slug": "deer-valley",
+   "name": "Deer Valley",
+   "region": "Utah",
+   "country": "US",
+   "lonlat": [
+    -111.48230664997293,
+    40.61156202831117
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261125T044636Z-6467cc",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 196226489,
+    "sha256": "252bb4474aa9c12b61a183b0ee096c43e5cb38bc2cd14743c7c9f40dcbcac8f1",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/deer-valley/v3/deer-valley.zip",
+    "content": "b7b44836c8585a43"
+   }
+  },
+  {
+   "slug": "heavenly",
+   "name": "Heavenly Mountain",
+   "region": "Nevada",
+   "country": "US",
+   "lonlat": [
+    -119.9121209924554,
+    38.940435044334656
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 5,
+    "formatVersion": 1,
+    "build": "20261125T171642Z-884a98",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 154191037,
+    "sha256": "51871d64bdd38d41a66230d4261d36a0c08159a0a1bff5db6d9906088bc1487c",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/heavenly/v5/heavenly.zip",
+    "content": "ec040968b8975c3f"
+   }
+  },
+  {
+   "slug": "jackson-hole-mountain",
+   "name": "Jackson Hole Mountain",
+   "region": "Wyoming",
+   "country": "US",
+   "lonlat": [
+    -110.84947390286234,
+    43.595423298152696
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261125T043452Z-0c3d9f",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 95391689,
+    "sha256": "a6cb28977e70d5fdce7844be39ce3aa1f8c15ee82e8d0c950764e124e8dc86f1",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/jackson-hole-mountain/v3/jackson-hole-mountain.zip",
+    "content": "a57f7e4d22eec90d"
+   }
+  },
+  {
+   "slug": "keystone",
+   "name": "Keystone",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -105.93316340295861,
+    39.57226147133073
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 4,
+    "formatVersion": 1,
+    "build": "20261125T170004Z-b6cb8f",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 169770169,
+    "sha256": "663bb1c34cbb02815cbb499de758f9574d0d4876b8d9a1d3f1967f1a5f83bf3f",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/keystone/v4/keystone.zip",
+    "content": "cf3479c1c6211ef8"
+   }
+  },
+  {
+   "slug": "killington",
+   "name": "Killington",
+   "region": "Vermont",
+   "country": "US",
+   "lonlat": [
+    -72.78616527262324,
+    43.610998299574064
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261125T043723Z-6cc4ef",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 132007662,
+    "sha256": "c509f8a5fc387ab8484d8c18b3c575666f58cfdbd5ac691d8a55035a31753575",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/killington/v3/killington.zip",
+    "content": "1c461db0ef1d8af6"
+   }
+  },
+  {
+   "slug": "mont-tremblant-resort-station-mont-tremblant",
+   "name": "Mont Tremblant Resort, Station Mont Tremblant",
+   "region": "Quebec",
+   "country": "CA",
+   "lonlat": [
+    -74.55587387119668,
+    46.22506408239066
+   ],
+   "tier": "bronze",
+   "status": "playable",
+   "pack": {
+    "version": 2,
+    "formatVersion": 1,
+    "build": "20261122T153048Z-9f4c7e",
+    "built": "2026-11-22",
+    "pipeline": "874dd77",
+    "bytes": 129827462,
+    "sha256": "a5f473fee8fa0181ebe6ffea640a216b3b1ce483614a6ea8d81f5ccef7a94ddb",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/mont-tremblant-resort-station-mont-tremblant/v2/mont-tremblant-resort-station-mont-tremblant.zip",
+    "content": "df59054628eb9fc2"
+   }
+  },
+  {
+   "slug": "mount-bohemia",
+   "name": "Mount Bohemia",
+   "region": "Michigan",
+   "country": "US",
+   "lonlat": [
+    -88.01033154756794,
+    47.390002810243494
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 4,
+    "formatVersion": 1,
+    "build": "20261125T043550Z-895f12",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 38044164,
+    "sha256": "f3cb8cca7cbc7d9788afdbd5a2255853f6693aefe7adf3c088a549baf9892cbb",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/mount-bohemia/v4/mount-bohemia.zip",
+    "content": "7f405aa1658c6301"
+   }
+  },
+  {
+   "slug": "ohio-hills",
+   "name": "Ohio Hills (custom mashup)",
+   "region": "Ohio",
+   "country": "US",
+   "lonlat": [
+    -81.55938846025708,
+    41.274222890882655
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 2,
+    "formatVersion": 1,
+    "build": "20261125T044457Z-9d6f58",
+    "built": "2026-11-25",
+    "pipeline": "3a50d0c",
+    "bytes": 41496676,
+    "sha256": "3149ee9f87e351837fe082a931ae1cd5bb838b4932f38cca046792f177c1ed84",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/ohio-hills/v2/ohio-hills.zip",
+    "content": "cc9ab1ed08eb79ea"
+   }
+  },
+  {
+   "slug": "park-city-mountain",
+   "name": "Park City Mountain",
+   "region": "Utah",
+   "country": "US",
+   "lonlat": [
+    -111.54885316113614,
+    40.65405653237404
+   ],
+   "tier": "silver",
+   "status": "playable",
+   "pack": {
+    "version": 4,
+    "formatVersion": 1,
+    "build": "20261125T162534Z-1dcdb6",
+    "built": "2026-11-25",
+    "pipeline": "35f8e30",
+    "bytes": 250694245,
+    "sha256": "ae59ed735b8bb83c4fd87045840fcbc4f70b1739275983499b1ca96d42f1c277",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/park-city-mountain/v4/park-city-mountain.zip",
+    "content": "1774f2668b331e90"
+   }
+  },
+  {
+   "slug": "snowbird",
+   "name": "Snowbird",
+   "region": "Utah",
+   "country": "US",
+   "lonlat": [
+    -111.65031388708113,
+    40.565694279012526
+   ],
+   "tier": "silver",
+   "status": "playable",
+   "pack": {
+    "version": 4,
+    "formatVersion": 1,
+    "build": "20261125T170550Z-2b3d04",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 124287918,
+    "sha256": "26e25b294d98e30f10a6380ab70c9781c8347aab9eebe9caaa0e4e9ed3fca55a",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/snowbird/v4/snowbird.zip",
+    "content": "827ad8bad6b7a4a6"
+   }
+  },
+  {
+   "slug": "vail",
+   "name": "Vail",
+   "region": "Colorado",
+   "country": "US",
+   "lonlat": [
+    -106.34759030465688,
+    39.60017972811195
+   ],
+   "tier": "gold",
+   "status": "playable",
+   "pack": {
+    "version": 10,
+    "formatVersion": 1,
+    "build": "20261125T165832Z-503a2e",
+    "built": "2026-11-25",
+    "pipeline": "fe446d9",
+    "bytes": 294341782,
+    "sha256": "dccc36254420f68c870500362077e86068e17a72c3d3f9fb27257df6967d1e16",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/vail/v10/vail.zip",
+    "content": "5cfe4051efc2eb4b"
+   }
+  },
+  {
+   "slug": "whistler-blackcomb",
+   "name": "Whistler Blackcomb",
+   "region": "British Columbia",
+   "country": "CA",
+   "lonlat": [
+    -122.92592294080599,
+    50.080646141970206
+   ],
+   "tier": "bronze",
+   "status": "playable",
+   "pack": {
+    "version": 3,
+    "formatVersion": 1,
+    "build": "20261122T154852Z-07094a",
+    "built": "2026-11-22",
+    "pipeline": "874dd77",
+    "bytes": 221258667,
+    "sha256": "d847c5d6f6078d8f907aa3a89c256344e492e3a8f9f927ef6c2006e39f2d5995",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/whistler-blackcomb/v3/whistler-blackcomb.zip",
+    "content": "9b5ede3974d16e3f"
+   }
+  }
+ ],
+ "test": [
+  {
+   "slug": "synth",
+   "name": "Synthetic test mountain",
+   "region": "",
+   "country": "",
+   "lonlat": [
+    -106.35,
+    39.6
+   ],
+   "tier": null,
+   "status": "test",
+   "pack": {
+    "version": 5,
+    "formatVersion": 1,
+    "build": "20261122T144629Z-03230f",
+    "built": "2026-11-22",
+    "pipeline": "955780f",
+    "bytes": 48945281,
+    "sha256": "95cb8599dc72a943de29d7ef27931a0baf88d344a28c8edc4b9717c5803af99b",
+    "url": "https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/packs/synth/v5/synth.zip",
+    "content": "4eaa6cc336a689a5"
+   }
+  }
+ ]
+}
