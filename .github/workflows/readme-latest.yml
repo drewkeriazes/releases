@@ -1,6 +1,6 @@
 # Keeps README.md's "Latest" lines current: each `<!-- latest:<prefix> -->` block shows the newest `<prefix>/X.Y.Z`
-# release with its download links, and the newest app release keeps GitHub's Latest badge (a pack release never
-# takes it). Runs when a release is published, edited or deleted, and by hand (Actions > README latest > Run workflow).
+# release with its download links. Runs when a release is published, edited or deleted, and by hand
+# (Actions > README latest > Run workflow).
 # Releases made with this repo's own GITHUB_TOKEN would not start it; the source repos publish with an App token.
 name: README latest
 

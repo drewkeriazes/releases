@@ -1,5 +1,5 @@
-"""Fill each `<!-- latest:<prefix> -->` block in README.md with the newest release tagged `<prefix>/X.Y.Z`, and keep
-GitHub's Latest badge on the newest app release so a resort pack release never takes it.
+"""Fill each `<!-- latest:<prefix> -->` block in README.md with the newest release tagged `<prefix>/X.Y.Z`. Each app
+has its own block, so GitHub's single Latest badge is left alone.
 
 Usage: python readme_latest.py <owner/repo> <README path>. Needs `gh` signed in (GH_TOKEN in Actions)."""
 import json
@@ -54,17 +54,6 @@ def main(repo, readme_path):
     text = BLOCK.sub(lambda m: m[1] + block(shown[m["prefix"]]) + m[3], text)
     with open(readme_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-
-    apps = [r for r in shown.values() if r]
-    if apps:
-        latest = max(apps, key=lambda r: r["published_at"])
-        try:
-            current = json.loads(gh("api", f"repos/{repo}/releases/latest"))["id"]
-        except subprocess.CalledProcessError:  # 404: nothing is Latest yet
-            current = None
-        if current != latest["id"]:
-            gh("api", "-X", "PATCH", f"repos/{repo}/releases/{latest['id']}", "-f", "make_latest=true")
-            print(f"Marked {latest['tag_name']} Latest")
 
 
 if __name__ == "__main__":
