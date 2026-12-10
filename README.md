@@ -11,6 +11,7 @@ and buildings. Ride Vail top to bottom, take the chairs back up, race your own g
 ### Browser game (Windows and Apple Silicon Macs)
 
 <!-- latest:snowboardanywhere/web -->
+**Latest: 0.1.2** (2026-12-10): [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-mac.zip) | [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/web/0.1.2/SnowboardAnywhere-win.zip) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/web/0.1.2)
 <!-- /latest -->
 
 **Windows** (10 or 11, about 1 GB free):
@@ -37,6 +38,7 @@ The native version, still being built. It opens on an empty sky until its resort
 is the one to play for now.
 
 <!-- latest:snowboardanywhere/unity -->
+No release yet.
 <!-- /latest -->
 
 ### Resorts
