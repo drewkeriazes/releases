@@ -26,4 +26,4 @@ own terms; those licences apply to that data, not the terms above.
 ## Third-party software
 
 The apps include third-party software under its own licences (for example three.js and Node.js under the MIT License).
-Its notices ship inside each download.
+Each download from the next release on includes their notices in `THIRD-PARTY-NOTICES.txt`.
