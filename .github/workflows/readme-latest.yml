@@ -1,0 +1,44 @@
+# Keeps README.md's "Latest" lines current: each `<!-- latest:<prefix> -->` block shows the newest `<prefix>/X.Y.Z`
+# release with its download links, and the newest app release keeps GitHub's Latest badge (a pack release never
+# takes it). Runs when a release is published, edited or deleted, and by hand (Actions > README latest > Run workflow).
+# Releases made with this repo's own GITHUB_TOKEN would not start it; the source repos publish with an App token.
+name: README latest
+
+on:
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-latest
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Fill the latest blocks
+        run: python3 .github/scripts/readme_latest.py "$GITHUB_REPOSITORY" README.md
+
+      - name: Commit README if it changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet README.md; then
+            echo "README already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "README: latest releases" README.md
+          git push origin HEAD:main
