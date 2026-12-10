@@ -46,7 +46,29 @@ is the one to play for now.
 The games download resorts by themselves. The resort files are kept here too, as releases tagged
 `snowboardanywhere/packs/<resort>/v<N>`.
 
-### Data
+### Data sources and licences
 
-Terrain and imagery from USGS 3DEP lidar and NAIP, land cover from LANDFIRE, runs, lifts and buildings from
-OpenStreetMap contributors (ODbL) and OpenSkiMap.
+The resort packs are built from these sources. OpenStreetMap-derived parts of a pack (`features.json`: runs, lifts,
+buildings, roads, water, names; the groomed-run and run-direction masks) are a derivative of OpenStreetMap and are
+available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The rest is public
+domain or CC BY 4.0 as listed.
+
+- Elevation and lidar: U.S. Geological Survey 3D Elevation Program (public domain)
+- Terrain tiles: Mapterhorn, built from USGS 3DEP in the US and from national elevation models elsewhere (credit per
+  pack in `meta.json` attribution)
+- Imagery: USDA NAIP via Microsoft Planetary Computer (public domain)
+- Vegetation type, cover and height: LANDFIRE, USGS and U.S. Forest Service (public domain)
+- Geographic names: USGS GNIS (public domain); town names and sizes: US Census Bureau Gazetteer and population
+  estimates (public domain)
+- Map data © OpenStreetMap contributors, ODbL; ski area data: OpenSkiMap.org
+- Land cover: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA
+  WorldCover consortium (CC BY 4.0)
+- Canopy height: Lang, Jetz, Schindler, Wegner, "A high-resolution canopy height model of the Earth", Nature Ecology &
+  Evolution 7, 1778-1789 (2023), ETH Global Sentinel-2 10 m Canopy Height 2020 (CC BY 4.0)
+
+Each pack's own list is in its `meta.json` (`attribution`). Resort names are used as facts; no resort trademarks or
+trail map artwork are included.
+
+## Terms
+
+The apps here are free to download and play. See [TERMS.md](TERMS.md) for what you may do with them.
