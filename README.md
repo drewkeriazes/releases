@@ -38,7 +38,7 @@ The native version, still being built. It opens on an empty sky until its resort
 is the one to play for now.
 
 <!-- latest:snowboardanywhere/unity -->
-**Latest: 0.4.2** (2026-12-30): [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.2/SnowboardAnywhere-Unity-0.4.2-win.zip) | [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.2/SnowboardAnywhere-Unity-0.4.2-mac.zip) | [SHA256 sums](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.2/SHA256SUMS.txt) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/unity/0.4.2)
+**Latest: 0.4.3** (2026-12-30): [Windows](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.3/SnowboardAnywhere-Unity-0.4.3-win.zip) | [Mac (Apple Silicon)](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.3/SnowboardAnywhere-Unity-0.4.3-mac.zip) | [SHA256 sums](https://github.com/drewkeriazes/releases/releases/download/snowboardanywhere/unity/0.4.3/SHA256SUMS.txt) | [Notes](https://github.com/drewkeriazes/releases/releases/tag/snowboardanywhere/unity/0.4.3)
 <!-- /latest -->
 
 ### Resorts
